@@ -23,7 +23,7 @@ export default function Home() {
             <span className="eyebrow" style={{ animation: "fadeUp 1s cubic-bezier(.22,1,.36,1) both" }}>Web · SEO · Marketing Agency</span>
             <h1>
               <span className="line"><span style={{ "--d": ".1s" }}>Websites that</span></span>
-              <span className="line"><span className="grad" style={{ "--d": ".22s" }}>win clients,</span></span>
+              <span className="line"><span style={{ "--d": ".22s" }}><span className="hl">win clients</span>,</span></span>
               <span className="line"><span style={{ "--d": ".34s" }}>marketing that grows.</span></span>
             </h1>
             <p className="hero-lead">

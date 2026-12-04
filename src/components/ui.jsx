@@ -95,10 +95,10 @@ export function CtaBand({
             <p>{text}</p>
           </div>
           <div className="actions">
-            <a className="btn btn-dark" href={waLink()} target="_blank" rel="noopener noreferrer">
+            <a className="btn btn-mint" href={waLink()} target="_blank" rel="noopener noreferrer">
               <i className="bi bi-whatsapp" /> Chat on WhatsApp
             </a>
-            <Link className="btn btn-ghost" to="/contact" style={{ color: "#04130e", borderColor: "rgba(4,19,14,.35)" }}>
+            <Link className="btn btn-ghost" to="/contact">
               Get a Free Quote <i className="bi bi-arrow-right" />
             </Link>
           </div>

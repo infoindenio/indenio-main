@@ -81,7 +81,8 @@ const Main = () => {
       <Footer />
       <a className="wa-float" href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
         <i className="bi bi-whatsapp" />
-        <span className="tip">Chat with us on WhatsApp</span>
+        <span className="label">Chat with us</span>
+        <span className="dot" aria-hidden="true" />
       </a>
     </>
   );
