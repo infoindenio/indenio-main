@@ -2,6 +2,8 @@ import { Link } from "react-router-dom";
 import { stats, homeServices, projects, process, reasons, countries, waLink, getService } from "../data/site";
 import { SectionHead, Counter, Faq, LogoMarquee, CtaBand } from "../components/ui";
 import { ProjectGrid } from "../components/Projects";
+import { posts } from "../data/blog";
+import { PostCard } from "./Blog";
 
 const ticker = ["Web Development", "WooCommerce Stores", "SEO & Google Ranking", "Meta & Google Ads", "Social Media", "UI/UX Design", "Branding", "Mobile Apps"];
 
@@ -27,7 +29,7 @@ export default function Home() {
               <span className="line"><span style={{ "--d": ".34s" }}>marketing that grows.</span></span>
             </h1>
             <p className="hero-lead">
-              Indenio designs and builds custom websites and online stores, gets them ranking on Google and runs campaigns that turn visitors into real enquiries.
+              Indenio designs and builds custom websites and online stores for businesses in the UK, USA and Australia, gets them ranking on Google and runs campaigns that turn visitors into real enquiries.
             </p>
             <div className="hero-ctas">
               <a className="btn btn-wa" href={waLink("Hi Indenio, I'd like a free consultation.")} target="_blank" rel="noopener noreferrer">
@@ -94,7 +96,7 @@ export default function Home() {
       <section className="section section-alt">
         <div className="container">
           <div className="sec-row">
-            <SectionHead eyebrow="Latest work" title="Websites we've built & grown" text="A few recent projects for clients in Norway, Australia, the UK and Pakistan. Tap any project to see more." />
+            <SectionHead eyebrow="Latest work" title="Websites we've built & grown" text="Recent projects for clients in the UK, Australia, Norway and beyond. Tap any project to see more." />
             <Link className="btn btn-mint reveal" to="/project">View All Work <i className="bi bi-arrow-up-right" /></Link>
           </div>
           <ProjectGrid items={featured} />
@@ -165,8 +167,19 @@ export default function Home() {
         <LogoMarquee />
       </section>
 
-      {/* FAQ */}
+      {/* BLOG */}
       <section className="section">
+        <div className="container">
+          <div className="sec-row">
+            <SectionHead eyebrow="From the blog" title="Guides to help your business grow online" text="Plain-English advice on websites, SEO and marketing for businesses in the UK, USA and Australia." />
+            <Link className="btn btn-ghost reveal" to="/blog">All Articles <i className="bi bi-arrow-right" /></Link>
+          </div>
+          <div className="posts">{posts.slice(0, 3).map((p, i) => <PostCard key={p.slug} p={p} delay={i * 0.06} />)}</div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="section section-alt">
         <div className="container split" style={{ alignItems: "start" }}>
           <div>
             <SectionHead eyebrow="FAQ" title="Got questions? We've got answers" text="Can't find what you're looking for? Message us on WhatsApp and we'll reply quickly." />

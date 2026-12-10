@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/assets/indeniofaviconn.png" />
@@ -16,15 +16,27 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
-      gtag('config', 'G-EKVSEY10M9');
+      gtag('config', 'G-EKVSEY10M9', { send_page_view: false }); // page views are sent by the app (src/hooks/useSEO.js) with the right page title
     </script>
 
-    <title>Indenio | Web Development, SEO &amp; Digital Marketing Agency</title>
-    <meta name="description" content="Indenio builds custom websites, WooCommerce stores and apps, ranks them on Google and runs digital marketing for businesses in the UK, USA, Norway, Australia and Pakistan." />
-    <meta property="og:title" content="Indenio | Web Development, SEO &amp; Digital Marketing" />
-    <meta property="og:description" content="Custom websites, SEO and marketing that bring real enquiries. WhatsApp +92 345 4943966." />
-    <meta property="og:url" content="https://indenio.com" />
+    <!--seo-->
+    <title>Indenio | Web Design &amp; SEO Agency for UK, US &amp; Australia</title>
+    <meta name="description" content="Custom WordPress websites, WooCommerce stores, SEO and digital marketing for businesses in the UK, USA and Australia. Free consultation and a fixed quote within 24 hours." />
+    <link rel="canonical" href="https://indenio.com/" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Indenio | Web Design &amp; SEO Agency for UK, US &amp; Australia" />
+    <meta property="og:description" content="Custom WordPress websites, WooCommerce stores, SEO and digital marketing for businesses in the UK, USA and Australia." />
+    <meta property="og:url" content="https://indenio.com/" />
     <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://indenio.com/assets/og/indenio-og.jpg" />
+    <meta name="twitter:title" content="Indenio | Web Design &amp; SEO Agency for UK, US &amp; Australia" />
+    <meta name="twitter:description" content="Custom WordPress websites, WooCommerce stores, SEO and digital marketing for businesses in the UK, USA and Australia." />
+    <meta name="twitter:image" content="https://indenio.com/assets/og/indenio-og.jpg" />
+    <!--/seo-->
+    <meta property="og:site_name" content="Indenio" />
+    <meta property="og:locale" content="en_GB" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!--ld-org-->
   </head>
   <body>
     <div id="root"></div>

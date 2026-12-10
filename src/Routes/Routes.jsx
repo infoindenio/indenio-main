@@ -10,14 +10,10 @@ import OurProcess from "../pages/OurProcess";
 import Contact from "../pages/Contact";
 import { FaqPage, PrivacyPage, TermsPage, NotFound } from "../pages/Misc";
 import { services } from "../data/site";
+import { posts } from "../data/blog";
+import { legacyRedirects } from "../data/seo";
+import { BlogList, BlogPost } from "../pages/Blog";
 
-// Old template pages that no longer exist redirect to the closest page
-const redirects = {
-  "/home2": "/", "/home3": "/", "/team": "/about", "/team/team-details": "/about", "/pricing": "/contact",
-  "/blog": "/", "/blog-sidebar": "/", "/blog/blog-details": "/", "/blog/web-blog-details": "/",
-  "/blog/mobile-blog-details": "/", "/blog/why-blog-details": "/",
-  "/service/service-details": "/service", "/project/project-details": "/project",
-};
 
 export const router = createBrowserRouter([
   {
@@ -35,9 +31,11 @@ export const router = createBrowserRouter([
       { path: "project", element: <Portfolio /> },
       { path: "contact", element: <Contact /> },
       { path: "faq", element: <FaqPage /> },
+      { path: "blog", element: <BlogList /> },
+      ...posts.map((p) => ({ path: `blog/${p.slug}`, element: <BlogPost key={p.slug} slug={p.slug} /> })),
       { path: "privacypolicy", element: <PrivacyPage /> },
       { path: "termcondition", element: <TermsPage /> },
-      ...Object.entries(redirects).map(([from, to]) => ({ path: from.slice(1), element: <Navigate to={to} replace /> })),
+      ...Object.entries(legacyRedirects).map(([from, to]) => ({ path: from.slice(1), element: <Navigate to={to} replace /> })),
       { path: "*", element: <NotFound /> },
     ],
   },

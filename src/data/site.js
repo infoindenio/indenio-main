@@ -28,7 +28,7 @@ export const stats = [
   { value: 100, suffix: "%", label: "Custom-built, no templates" },
 ];
 
-export const countries = ["United Kingdom", "United States", "Norway", "Australia", "Pakistan"];
+export const countries = ["United Kingdom", "United States", "Australia", "Norway", "Pakistan"];
 
 // ---------------- Services ----------------
 export const categories = [

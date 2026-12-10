@@ -54,7 +54,7 @@ export default function Header() {
               </div>
             </div>
             <NavLink to="/project">Portfolio</NavLink>
-            <NavLink to="/ourprocess">Process</NavLink>
+            <NavLink to="/blog">Blog</NavLink>
             <NavLink to="/contact">Contact</NavLink>
           </nav>
 
@@ -81,7 +81,8 @@ export default function Header() {
           })}
         </div>
         <Link to="/project" style={{ transitionDelay: ".45s" }}>Portfolio</Link>
-        <Link to="/ourprocess" style={{ transitionDelay: ".5s" }}>Process</Link>
+        <Link to="/blog" style={{ transitionDelay: ".5s" }}>Blog</Link>
+        <Link to="/ourprocess" style={{ transitionDelay: ".52s" }}>Process</Link>
         <Link to="/contact" style={{ transitionDelay: ".55s" }}>Contact</Link>
         <a className="btn btn-wa" href={waLink()} target="_blank" rel="noopener noreferrer">
           <i className="bi bi-whatsapp" /> Chat on WhatsApp

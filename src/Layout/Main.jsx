@@ -3,7 +3,7 @@ import { Outlet, useLocation } from "react-router-dom";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import { waLink } from "../data/site";
-import usePageTracking from "../usePageTracking";
+import useSEO from "../hooks/useSEO";
 
 // Adds the "in" class to every .reveal element as it scrolls into view
 function useRevealOnScroll(pathname) {
@@ -63,7 +63,7 @@ function ScrollProgress() {
 
 const Main = () => {
   const { pathname } = useLocation();
-  usePageTracking();
+  useSEO();
   useRevealOnScroll(pathname);
   useCardGlow();
 
